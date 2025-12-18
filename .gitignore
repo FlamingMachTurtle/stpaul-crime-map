@@ -2,10 +2,6 @@
 node_modules/
 .npm
 
-# Database (too large for repo - download separately)
-*.sqlite3
-*.sqlite
-*.db
 
 # Build outputs
 client/dist/
