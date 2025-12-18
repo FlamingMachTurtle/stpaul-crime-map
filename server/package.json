@@ -1,0 +1,24 @@
+{
+  "name": "stpaul-crime-server",
+  "version": "1.0.0",
+  "description": "RESTful API server for St. Paul crime data",
+  "type": "module",
+  "main": "server.mjs",
+  "author": {
+    "name": "Eli"
+  },
+  "contributors": [
+    "Caiden",
+    "Charlotte"
+  ],
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node server.mjs"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "sqlite3": "^5.1.6"
+  }
+}
+
