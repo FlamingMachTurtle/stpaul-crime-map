@@ -73,11 +73,14 @@ Start both the API server and Vue development server with a single command:
 npm run dev
 ```
 
-This launches:
-- **Backend API** at `http://localhost:8000`
-- **Frontend** at `http://localhost:5173` (with API proxy)
+This automatically:
+- Kills any existing processes on ports 8000 and 5173
+- Launches **Backend API** at `http://localhost:8000`
+- Launches **Frontend** at `http://localhost:5173` (with API proxy)
 
 Open your browser to `http://localhost:5173` to use the application.
+
+**Note:** The `dev` script automatically clears ports 8000 and 5173 before starting, so you won't encounter "port already in use" errors.
 
 ### Individual Services
 
